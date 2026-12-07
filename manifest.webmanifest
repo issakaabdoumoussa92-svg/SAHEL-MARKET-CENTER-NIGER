@@ -1,0 +1,40 @@
+{
+  "name": "Sahel-Market-Center",
+  "short_name": "Sahel Market",
+  "description": "Marché en ligne du Niger et services Taimako.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B4A27",
+  "theme_color": "#0B4A27",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Services Taimako",
+      "url": "./services.html"
+    },
+    {
+      "name": "Produits",
+      "url": "./index.html#catalogue"
+    }
+  ]
+}

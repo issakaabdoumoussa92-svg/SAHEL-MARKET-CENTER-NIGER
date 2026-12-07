@@ -1,0 +1,42 @@
+APPLICATION ANDROID (APK) ET GOOGLE PLAY
+
+Ce dossier ne contient pas de fichier APK : il faut des outils Android et un
+compte de signature que je n'ai pas ici. Le site est déjà une application
+installable (PWA) et voici comment obtenir l'APK en une heure environ.
+
+ETAPE 1 - Mettre le site en ligne en HTTPS
+Envoyez tout le contenu de ce dossier (index.html, manifest.webmanifest, sw.js,
+icon-*.png...) chez un hébergeur HTTPS (Netlify Drop, Cloudflare Pages, GitHub
+Pages ou votre nom de domaine). Ouvrez l'adresse sur un téléphone : Chrome doit
+proposer "Installer l'application".
+
+ETAPE 2 - Fabriquer l'APK
+1. Ouvrez pwabuilder.com dans un navigateur.
+2. Collez l'adresse de votre site, puis "Start".
+3. Choisissez "Package for stores" puis "Android".
+4. Remplissez le nom (Taimako Services) et l'identifiant (par exemple
+   com.taimako.services). Laissez PWABuilder créer la clé de signature.
+5. Téléchargez le paquet. Il contient un APK (pour partager) et un AAB (pour
+   Google Play), plus la clé de signature.
+GARDEZ LA CLE DE SIGNATURE ET SON MOT DE PASSE : sans elle vous ne pourrez plus
+mettre à jour l'application.
+
+ETAPE 3 - Téléchargement direct depuis le site
+1. Envoyez le fichier APK chez votre hébergeur, à côté de index.html.
+2. Dans l'espace admin, Réglages, écrivez son adresse dans "Lien de
+   téléchargement de l'APK" (par exemple https://votresite.com/taimako.apk).
+3. Un bouton "Télécharger l'application Android" apparaît sur le site.
+Sur le téléphone, Android demande d'autoriser l'installation depuis le
+navigateur : c'est normal pour un APK hors Google Play.
+
+ETAPE 4 - Google Play
+1. Créez un compte développeur sur play.google.com/console (paiement unique,
+   vérifiez le montant actuel). Une pièce d'identité peut être demandée.
+2. Créez l'application, envoyez le fichier AAB.
+3. Remplissez la fiche : description, icône, captures d'écran, politique de
+   confidentialité (une page web qui explique quelles données vous gardez).
+4. Envoyez pour validation. Google peut mettre plusieurs jours.
+5. Quand l'application est publiée, collez son lien dans Réglages, "Lien Google
+   Play" : le bouton Google Play apparaît sur le site.
+Les comptes personnels récents peuvent devoir faire tester l'application par un
+groupe de testeurs avant publication : lisez les règles actuelles dans la console.

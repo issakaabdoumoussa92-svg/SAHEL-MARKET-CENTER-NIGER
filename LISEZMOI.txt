@@ -1,0 +1,134 @@
+TAIMAKO SERVICES - DOSSIER COMPLET
+
+CONTENU
+- index.html              le site (un seul fichier, il contient tout le code)
+- manifest.webmanifest, sw.js, icon-*.png   pour installer le site comme une application
+- logo-taimako.svg        le logo
+- arriere-plan-taimako.svg  l'image d'arrière-plan du haut de page
+- fiches/                 12 fiches publicitaires (1080 x 1350), une par service
+
+METTRE EN LIGNE
+1. Envoyez tous les fichiers (sauf le dossier fiches si vous voulez) dans le même
+   dossier d'un hébergement HTTPS (Netlify Drop, Cloudflare Pages, GitHub Pages,
+   votre nom de domaine).
+2. Ouvrez l'adresse sur le téléphone.
+   Android (Chrome) : menu puis "Installer l'application".
+   iPhone (Safari) : Partager puis "Sur l'écran d'accueil".
+
+MODIFIER LE SITE
+- Version complète avec espace admin : celle publiée sur claude.ai. Vous y
+  modifiez tout (services, prix, régions, textes, logo, fond, FAQ, photos,
+  fiches publicitaires, prestataires, gains) sans toucher au code.
+- Version fichier (ce dossier) : ouvrez index.html#admin (ou le lien "Espace
+  admin" en bas de la page) et entrez le mot de passe administrateur. Vous
+  modifiez tout dans le navigateur, puis l'onglet "Publier" télécharge un
+  nouvel index.html à envoyer sur votre hébergement à la place de l'ancien.
+  Les modifications ne sont visibles du public qu'après cet envoi.
+  Le mot de passe se change dans l'onglet "Publier".
+  Il protège contre les visiteurs ordinaires, pas contre quelqu'un qui sait
+  lire le code du fichier. Ne mettez pas d'informations secrètes dedans.
+
+PHOTOS
+Les fiches et les services utilisent pour l'instant une illustration. Ajoutez
+vos vraies photos dans l'espace admin (onglets Services, Publicités, Prestataires)
+et téléchargez les fiches finies avec le bouton "Télécharger l'image".
+
+NOUVEAUTES : LANCEMENT
+Dans l'espace admin, l'onglet "Lancement" contient : le suivi des prestataires
+par service dans votre ville de départ, le message de recrutement et l'affiche
+pour prestataires, la liste des services et prestataires sans photo, le plan de
+14 jours de publicité (texte à copier + image), le rappel du nom de domaine et
+une liste de contrôle. Le formulaire "Devenir prestataire" est sur le site.
+Les règles, avis, conditions et numéros de paiement se modifient dans
+"Textes et images" et "Réglages". Le haoussa est un brouillon : faites-le relire
+par un locuteur avant de l'activer (le zarma n'est pas inclus). Je ne suis pas
+juriste : faites confirmer enregistrement, taxes et conditions par un conseiller
+local. La section paiement affiche seulement des numéros, elle ne traite aucun paiement.
+
+AFFICHES ET APPLICATION
+- Admin, onglet Publicités : le bouton "Une fiche par service" crée la fiche
+  de chaque service qui n'en a pas encore.
+- Sur le site, la section "Créez votre affiche" permet à un prestataire de
+  fabriquer sa propre affiche avec sa photo et son téléphone. L'image se crée
+  sur son téléphone, puis il vous l'envoie sur WhatsApp.
+- Admin, onglet Prestataires : le champ "Affiche du prestataire" permet d'ajouter
+  l'affiche reçue. Elle apparaît dans "Les services du moment" avec un bouton
+  pour demander ce prestataire.
+- Application : voir GUIDE-APPLICATION-ANDROID.txt. Les liens APK et Google Play
+  se saisissent dans Réglages.
+
+CONFIDENTIALITE, SIGNALEMENT, SAUVEGARDE
+- Une politique de confidentialité (modèle à faire relire) est dans le pied de
+  page, adresse : votre-site#confidentialite. Elle est modifiable dans Textes et
+  images. Google Play en demande une.
+- "Signaler un problème" (pied de page et fiche de chaque prestataire) ouvre
+  WhatsApp avec un message prêt.
+- Admin, Réglages : "Télécharger la sauvegarde" enregistre tout le contenu.
+- robots.txt autorise les moteurs de recherche. Après la mise en ligne, créez
+  un compte Google Search Console pour faire indexer l'adresse.
+
+INSTALLER L'APPLICATION
+Le bouton "Installer l'application" est toujours visible. Quand le navigateur le
+permet, il lance l'installation. Sinon il affiche les étapes pour Android,
+iPhone ou ordinateur. L'installation ne marche que depuis l'adresse en ligne du
+site (https), pas depuis le fichier ouvert sur le téléphone.
+
+
+LANGUES DU SITE (bouton « FR » en haut à droite)
+-------------------------------------------------
+- Français : langue d'origine, complète.
+- English : traduction complète du site public (brouillon à relire).
+- Hausa : traduction du site public (BROUILLON, à faire relire par un locuteur natif avant de s'en servir en public).
+- Zarma : traduction PARTIELLE (quelques phrases seulement). Le reste reste en français.
+- Le choix de la langue est mémorisé sur l'appareil du visiteur.
+- Les messages envoyés sur WhatsApp restent en français, pour que les prestataires les comprennent.
+- Dans l'administration, onglet Réglages : cases pour afficher ou masquer chaque langue dans le menu.
+- Pour compléter le zarma ou corriger le haoussa : remplir le fichier traductions-a-completer.csv
+  (colonnes Français / English / Hausa / Zarma) et me le renvoyer, je l'intègre.
+
+
+COULEURS ET ILLUSTRATIONS (version 12)
+--------------------------------------
+- L'interface reprend les couleurs du drapeau du Niger : orange, blanc et vert (bandes tricolores en haut de page et du pied de page, soleil orange, fond vert).
+- Chacun des 12 services a une illustration originale (dossier illustrations/, format SVG). Elle s'affiche automatiquement sur la fiche du service, sur les fiches publicitaires et sur les affiches.
+- Pour mettre une vraie photo à la place : Administration > Services > Photo du service. La photo remplace l'illustration.
+- Les affiches et vidéos de promotion déjà envoyées gardent leurs anciennes couleurs (indigo). Je peux les refaire aux couleurs du Niger.
+
+
+VERSION 13 : DÉCOR HISTORIQUE
+-----------------------------
+- Fond de la première page : la Grande Mosquée d'Agadez (minaret en terre crue) au coucher du soleil, avec une caravane de chameaux. Vous pouvez le remplacer dans Administration > Textes et images.
+- Les 12 illustrations de services ont un décor plus riche : lumière dorée, montagnes de l'Aïr, minaret d'Agadez au loin, ombres et grain.
+- Nouvelle section « Le Niger, une histoire à fêter » : mosquée d'Agadez, Croix d'Agadez, Ténéré et caravanes, girafes de Kouré. Se masque dans Administration > Réglages.
+- Les textes historiques sont courts et prudents. Faites-les relire avant de les imprimer.
+- Les images sont des illustrations dessinées, pas des photos. Les fichiers SVG sont dans illustrations/ et illustrations/histoire/.
+
+
+VERSION 14 : NOUVEAU STYLE D'ACCUEIL (personnages dessinés)
+-----------------------------------------------------------
+- Bandeau d'accueil vert vif : titre jaune, boutons « Faire une demande » et « Voir les prestataires », mosquée d'Agadez, panier et poterie, et un personnage dessiné (style bande dessinée) qui tient le drapeau du Niger. Aucune photo de personne réelle.
+- Le formulaire de demande est maintenant juste sous le bandeau.
+- 6 grandes tuiles colorées (Transport, Livraison, Maison, Informatique, Beauté et mode, Fêtes) : un clic choisit le service dans le formulaire.
+- Bandeau de confiance (prestataires vérifiés, paiement après le service, réponse rapide) et 3 bannières (service client, Made in Niger, livraison rapide).
+- Pour changer l'image du bandeau : Administration > Textes et images. Fichier d'origine : illustrations/accueil/hero-accueil.svg.
+
+=== v15 : Sahel-Market-Center (marché + services réunis) ===
+- Le site s'appelle maintenant Sahel-Market-Center (modifiable dans Administration > Réglages).
+- Nouveau : catégories, produits populaires, catalogue avec recherche, boutiques, panier avec commande WhatsApp (paiement à la livraison), compte local et favoris.
+- Taimako Services reste en dessous (section « Besoin d'un service ? »).
+- Administration : onglets « Produits » et « Boutiques ». Les produits et boutiques marqués « Exemple » sont des modèles à remplacer. Ne mettez de note/avis que s'ils sont vrais.
+- Personnages dessinés (aucune photo de vraies personnes). Dessins dans illustrations/marche/.
+- Pas de paiement par carte : la commande part sur WhatsApp. Le compte reste sur l'appareil du client.
+
+=== v16 : visuels photo de votre maquette ===
+- L'accueil, 5 produits (boubou, riz, smartphone, huile, sandales), les 6 catégories et 3 bannières utilisent maintenant les images de votre maquette (recadrées). Originaux dans illustrations/photos-maquette/.
+- Les autres produits gardent un dessin tant que vous n'ajoutez pas de photo (Administration > Produits).
+- Les images de la maquette sont petites : pour un rendu net, remplacez-les par vos vraies photos en haute définition.
+
+=== v17 : deux pages ===
+- Page 1 « Sahel-Market-Center » (adresse du site, #) : marché, produits, boutiques.
+- Page 2 « Taimako Services » (adresse #services-sec) : demande de service, prestataires, inscription, tarifs, questions.
+- Le menu (Accueil / Services) bascule d'une page à l'autre. Liens directs : …#services-sec et …#catalogue.
+
+=== v18 : version à héberger ===
+Voir HEBERGEMENT.md. Deux fichiers (index.html = marché, services.html = Taimako), images WebP, polices intégrées (Inter), référencement (titres, descriptions, aperçu WhatsApp, sitemap), numéro de commande dans le message WhatsApp.
