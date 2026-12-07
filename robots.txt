@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /fiches/
-Sitemap: https://VOTRE-DOMAINE.com/sitemap.xml
+# Remplacez VOTRE-SITE.com par l'adresse réelle de votre site
+Sitemap: https://VOTRE-SITE.com/sitemap.xml
